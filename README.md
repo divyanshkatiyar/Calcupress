@@ -112,8 +112,6 @@ The CMPLX mode provides dedicated complex-number functionality.
 - Polar-to-rectangular conversion.
 - Rectangular-to-polar conversion.
 
-Work with complex quantities without leaving the scientific calculator environment.
-
 ---
 
 ## ∫ Calculus Workspace
@@ -125,8 +123,6 @@ Essential calculus operations are integrated into CalcuPress.
 | Differentiation | Calculate derivatives of mathematical functions |
 | Definite Integration | Evaluate integrals between specified limits |
 | Indefinite Integration | Obtain symbolic integration results where supported |
-
-The calculus tools support mathematical functions and variable-based expressions, making them useful for engineering mathematics and scientific calculations.
 
 ---
 
@@ -184,8 +180,6 @@ Visualize mathematical behaviour on a shared coordinate plane to explore and com
 - Respect the calculator's DEG/RAD setting for trigonometric functions.
 - Skip discontinuities and undefined points during plotting.
 
-A dedicated visualization environment for exploring equations, understanding function behaviour, and developing mathematical intuition.
-
 ---
 
 # 🏛️ Engineering Math Workspace
@@ -216,8 +210,6 @@ Example input:
 dy/dx + 2y = e^x
 ```
 
-The workspace is designed around the original mathematical problem rather than requiring users to manually populate separate coefficient fields.
-
 ## ℒ Integral Transform Solver
 
 A dedicated environment for important integral-transform operations in engineering mathematics.
@@ -237,15 +229,13 @@ A dedicated environment for important integral-transform operations in engineeri
 - Dedicated engineering mathematics interface.
 - Mathematical notation support.
 
-The transform workspace brings important mathematical techniques used in signals and systems, differential equations, and engineering analysis into the CalcuPress ecosystem.
-
-**Mathematical note:** Symbolic results depend on the supported mathematical form. PDE solutions may remain families of functions when initial or boundary conditions are not supplied as part of the problem.
+The transform workspace brings important mathematical techniques used in signals and systems, differential equations, and engineering within the CalcuPress™ ecosystem.
 
 ---
 
 ## 📏 All-in-One Unit Converter
 
-A dedicated unit-conversion workspace for common scientific and engineering measurements.
+An integrated unit-conversion workspace keeping everyday scientific and engineering measurements.
 
 | Category | Application |
 |---|---|
@@ -258,30 +248,15 @@ A dedicated unit-conversion workspace for common scientific and engineering meas
 | ⏱️ Time | Time measurements |
 | 💾 Data | Digital information quantities |
 
-An integrated conversion environment that keeps everyday scientific utility alongside advanced mathematical tools.
-
 ---
 
 ## 🗑 Calculation History & Variable Storage
 
-CalcuPress includes tools to make repeated calculations more convenient.
-
-### Calculation History
-
-- Review previous calculations.
-- View the number of saved calculations.
-- Retain calculation history in browser storage.
-- Clear saved history when required.
+CalcuPress™ streamlines repeated calculations with persistent browser-based history—allowing users to review entries, track the saved count, and clear records anytime.
 
 ### Variable & Constant Assignment
 
-Store numerical values in:
-
-```text
-x, y, z, A, B, C
-```
-
-Reuse assigned variables in subsequent calculator expressions to reduce repetitive input.
+Store numerical values as variables and reuse them in subsequent expressions to reduce repetitive input.
 
 ---
 
@@ -303,13 +278,13 @@ CalcuPress™ pairs powerful mathematics with a thoughtful Material You / Materi
 
 ### User Experience
 
-CalcuPress unifies scientific calculation, mathematical modes, graphing, and engineering tools into a single, seamless interface. Prioritizing clarity, accessibility, and ease of use, it delivers a comfortable and consistent user experience.
+CalcuPress™ unifies scientific calculation, mathematical modes, graphing, and engineering tools into a single, seamless interface. Prioritizing clarity, accessibility, and ease of use, it delivers a comfortable and consistent user experience.
 
 ---
 
-## 🎯 What Makes CalcuPress Stand Out?
+## 🎯 What Makes CalcuPress™ Stand Out?
 
-| Conventional Approach | CalcuPress Approach |
+| Conventional Approach | CalcuPress™ Approach |
 |---|---|
 | Separate tools for different mathematical tasks | A unified scientific and engineering workspace |
 | Calculator-focused functionality | Scientific calculation plus mathematical problem-solving |
@@ -321,17 +296,13 @@ CalcuPress unifies scientific calculation, mathematical modes, graphing, and eng
 
 ### One Application. Multiple Mathematical Workflows.
 
-CalcuPress brings together:
-
 **Calculate → Solve → Transform → Visualize → Convert**
 
-The goal is to reduce the need to move between disconnected applications when working with different dimensions of mathematics.
+CalcuPress™ unifies these workflows to eliminate switching between disconnected math applications.
 
 ---
 
 ## 👥 Who Can Use CalcuPress?
-
-CalcuPress is designed for users who regularly work with scientific and mathematical concepts.
 
 | Audience | Potential Applications |
 |---|---|
@@ -342,7 +313,7 @@ CalcuPress is designed for users who regularly work with scientific and mathemat
 | 🧑‍🏫 Educators | Mathematical demonstrations and concept exploration |
 | 🔬 Science Enthusiasts | Scientific computing and mathematical experimentation |
 
-From a quick calculation to a more involved mathematical problem, CalcuPress provides a common environment to get started.
+CalcuPress™ gives anyone working with scientific and mathematical concepts a unified environment—from quick calculations to complex problems.
 
 ---
 
