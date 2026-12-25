@@ -1,8 +1,6 @@
 
 # 🌐 **[CalcuPress™](https://divyanshkatiyar.github.io/Calcupress/)**
 
-**Material You Expressive Advanced Mathematical Workspace**
-
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -10,11 +8,7 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 
-> **From scientific calculations to advanced engineering mathematics — one unified workspace.**
-
-CalcuPress™ has evolved beyond the conventional scientific calculator and unit converter into an advanced **web-based engineering and scientific computing workspace**.
-
-Combining scientific calculations, complex mathematics, calculus, matrix and vector algebra, equation solving, interactive function visualization, differential equations, integral transforms, and unit conversion, CalcuPress brings multiple dimensions of mathematical computing together in one cohesive environment.
+**Material You Expressive Advanced Mathematical Workspace** — unified scientific computing, visualization, calculus, linear algebra, differential equations, transforms, and unit conversion in one web-based engineering environment.
 
 ---
 
@@ -323,11 +317,7 @@ Inspired by the **Material You / Material 3 design language**, the interface aim
 
 ### User Experience
 
-The interface brings together scientific calculation, mathematical modes, tool navigation, graph plotting, and engineering problem-solving without making the application feel like a collection of disconnected utilities.
-
-The emphasis is on clarity, accessibility, consistency, and convenient interaction.
-
-**CalcuPress is not just about what mathematical operations can be performed; it is also about how comfortably users can work with them.**
+CalcuPress unifies scientific calculation, mathematical modes, graphing, and engineering tools into a single, seamless interface. Prioritizing clarity, accessibility, and ease of use, it delivers a comfortable and consistent user experience.
 
 ---
 
@@ -361,7 +351,7 @@ CalcuPress is designed for users who regularly work with scientific and mathemat
 |---|---|
 | 🎓 Engineering Students | Engineering mathematics, transforms, calculus, matrices, and vectors |
 | 📚 Mathematics Students | Equations, differentiation, integration, and function analysis |
-| ⚡ Electronics & Electrical Engineering Learners | Mathematical calculations, differential equations, and transforms |
+| ⚡ Electronics & Electrical Engineers | Mathematical calculations, differential equations, and transforms |
 | 📈 STEM Learners | Scientific calculations and function visualization |
 | 🧑‍🏫 Educators | Mathematical demonstrations and concept exploration |
 | 🔬 Science Enthusiasts | Scientific computing and mathematical experimentation |
