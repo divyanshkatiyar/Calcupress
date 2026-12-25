@@ -8,11 +8,11 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 
-**Material You Expressive Advanced Mathematical Workspace** — unified scientific computing, visualization, calculus, linear algebra, differential equations, transforms, and unit conversion in one web-based engineering environment.
+**Material-You Expressive Advanced Mathematical Workspace** — unified scientific computing, visualization, calculus, linear algebra, differential equations, transforms, and unit conversion in one web-based engineering environment.
 
 ---
 
-### 🛑 WARNING 🛑
+### 🛑 WARNING — Intellectual Property 🛑
 
 **Copyright © 2026 CalcuPress™ | Divyansh Katiyar — All Rights Reserved.**
 
@@ -28,17 +28,8 @@ Any violation of the above said terms is subject to legal action under applicabl
 
 CalcuPress™ combines an elegant **Material You-inspired UI** with an unified scientific and engineering environment for mathematical computing, symbolic problem-solving, and graphical visualization.
 
-⚡ A consolidated workspace instead of disconnected tools.
-
-🧮 Multiple scientific and mathematical computing modes.
-
-📈 Interactive mathematical visualization.
-
-∫ Dedicated calculus and integral-transform capabilities.
-
-∂ Engineering mathematics with ODE and PDE problem-solving.
-
-🎨 A refreshed, expressive, responsive, and user-friendly interface.
+- ∫ Dedicated calculus and integral-transform tools.
+- ∂ Engineering math with ODE and PDE solvers.
 
 ---
 
@@ -322,9 +313,7 @@ CalcuPress™ gives anyone working with scientific and mathematical concepts a u
   </a>
 </p>
 
-Open CalcuPress in a modern web browser and navigate to the mathematical workspace you need.
-
-For the complete application experience, JavaScript must be enabled. An internet connection may be required to load externally hosted mathematical resources.
+Open CalcuPress in any modern browser and select your desired workspace. Enable JavaScript and maintain an internet connection to load external mathematical resources.
 
 ---
 
@@ -332,9 +321,6 @@ For the complete application experience, JavaScript must be enabled. An internet
 
 ```text
 Calcupress/
-│
-├── Assets/
-│   └── Interface screenshots
 │
 ├── index.html
 ├── README.md
@@ -357,20 +343,6 @@ CalcuPress is an evolving project. Potential future expansions include:
 - 🎙️ Voice Input
 
 These represent possible future enhancements and are not necessarily available in the current release.
-
----
-
-## 📄 License & Proprietary Rights
-
-**CalcuPress™ is proprietary software.**
-
-Copyright © 2026 Divyansh Katiyar — All Rights Reserved.
-
-Detailed terms and the full proprietary software and copyright notice can be viewed **[here](https://github.com/divyanshkatiyar/Calcupress/blob/main/LICENSE)**.
-
-Access to CalcuPress is granted solely for personal use. No open-source licence, redistribution permission, modification permission, or commercial-use permission is granted.
-
-All rights relating to the software, product identity, name, trademarks, logos, graphics, visual assets, and underlying implementation remain reserved by the owner, subject to applicable law.
 
 ---
 
