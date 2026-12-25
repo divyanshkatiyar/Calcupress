@@ -172,9 +172,7 @@ Select the appropriate equation type, enter the required coefficients, and solve
 
 ## 📈 Interactive 2-D Function Plotter
 
-Move beyond numerical answers and visualize mathematical behaviour.
-
-The built-in graph plotter provides a common coordinate plane for exploring and comparing mathematical functions.
+Visualize mathematical behaviour on a shared coordinate plane to explore and compare functions beyond numerical results.
 
 ### Features
 
@@ -192,13 +190,7 @@ A dedicated visualization environment for exploring equations, understanding fun
 
 # 🏛️ Engineering Math Workspace
 
-**From evaluating mathematical expressions to solving engineering mathematics problems.**
-
-One of the defining expansions of CalcuPress is its dedicated Engineering Math Workspace.
-
-It introduces a focused, prompt-based environment for mathematical problem-solving, combining differential-equation solving and integral transforms in one place.
-
-Instead of switching between separate tools for every mathematical topic, users can enter the original equation or mathematical question and work through the appropriate solver.
+CalcuPress's Engineering Math Workspace provides a prompt-based environment for differential equations and integral transforms, letting users solve equations directly in one place without switching tools.
 
 ## ∂ Differential Equations Solver
 
@@ -295,11 +287,7 @@ Reuse assigned variables in subsequent calculator expressions to reduce repetiti
 
 ## 🎨 Material 3 Expressive UI
 
-**Powerful mathematics deserves an equally thoughtful user experience.**
-
-CalcuPress places strong emphasis on its visual identity, interaction design, and interface consistency.
-
-Inspired by the **Material You / Material 3 design language**, the interface aims to make a growing collection of mathematical tools feel approachable, organized, and visually cohesive.
+CalcuPress™ pairs powerful mathematics with a thoughtful Material You / Material 3 visual identity, interaction design, and interface consistency to keep growing tools approachable, organized, and cohesive.
 
 ### Visual Design
 
