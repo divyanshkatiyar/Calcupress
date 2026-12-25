@@ -212,7 +212,7 @@ dy/dx + 2y = e^x
 
 ## ℒ Integral Transform Solver
 
-A dedicated environment for important integral-transform operations in engineering mathematics.
+A dedicated environment for essential integral transforms in engineering mathematics and signals and systems.
 
 | Transform | Supported Capability |
 |---|---|
@@ -228,8 +228,6 @@ A dedicated environment for important integral-transform operations in engineeri
 - Step-by-step explanations.
 - Dedicated engineering mathematics interface.
 - Mathematical notation support.
-
-The transform workspace brings important mathematical techniques used in signals and systems, differential equations, and engineering within the CalcuPress™ ecosystem.
 
 ---
 
@@ -278,7 +276,7 @@ CalcuPress™ pairs powerful mathematics with a thoughtful Material You / Materi
 
 ### User Experience
 
-CalcuPress™ unifies scientific calculation, mathematical modes, graphing, and engineering tools into a single, seamless interface. Prioritizing clarity, accessibility, and ease of use, it delivers a comfortable and consistent user experience.
+CalcuPress™ unifies scientific computation, mathematical modes, graphing, and engineering tools into a single, seamless interface. Prioritizing clarity, accessibility, and ease of use, it delivers a comfortable and consistent user experience.
 
 | A unified scientific and engineering workspace instead of scattered tools |
 | :--- |
