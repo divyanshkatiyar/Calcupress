@@ -28,16 +28,9 @@ Any violation of the above said terms is subject to legal action under applicabl
 
 CalcuPress™ combines an elegant **Material You-inspired UI** with an unified scientific and engineering environment for mathematical computing, symbolic problem-solving, and graphical visualization.
 
-- ∫ Dedicated calculus and integral-transform tools.
-- ∂ Engineering math with ODE and PDE solvers.
-
----
-
-## ✨️ Core Feature Updates
-
 - **𝐀𝐝𝐯𝐚𝐧𝐜𝐞𝐝 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐚𝐥𝐜𝐮𝐥𝐚𝐭𝐨𝐫:** Multiple dedicated modes for standard scientific calculations, complex numbers, calculus, matrix algebra, vector algebra, and equation solving.
 
-- **𝐃𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭𝐢𝐚𝐥 & 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐥 𝐂𝐚𝐥𝐜𝐮𝐥𝐮𝐬:** Differentiation, definite integration, and symbolic indefinite integration, alongside inverse and hyperbolic trigonometric functions.
+- **𝐃𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭𝐢𝐚𝐥 & 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐥 𝐂𝐚𝐥𝐜𝐮𝐥𝐮𝐬: (∫ dx)** Differentiation, definite integration, and symbolic indefinite integration, alongside inverse and hyperbolic trigonometric functions.
 
 - **𝐂𝐨𝐦𝐩𝐥𝐞𝐱 𝐍𝐮𝐦𝐛𝐞𝐫 𝐎𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬 (a + ib):** Complex arithmetic, real and imaginary components, magnitude, argument, conjugate, and polar/rectangular conversions.
 
@@ -49,7 +42,7 @@ CalcuPress™ combines an elegant **Material You-inspired UI** with an unified s
 
 - **𝐈𝐧𝐭𝐞𝐫𝐚𝐜𝐭𝐢𝐯𝐞 𝟐-𝐃 𝐆𝐫𝐚𝐩𝐡 𝐏𝐥𝐨𝐭𝐭𝐞𝐫:** Plot and compare multiple mathematical functions on a common coordinate plane, with support for up to 16 functions.
 
-- **𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐌𝐚𝐭𝐡 𝐖𝐨𝐫𝐤𝐬𝐩𝐚𝐜𝐞:** Dedicated mathematical problem-solving environment for ordinary and partial differential equations.
+- **𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐌𝐚𝐭𝐡 𝐖𝐨𝐫𝐤𝐬𝐩𝐚𝐜𝐞:** Dedicated mathematical problem-solving environment for ordinary and partial differential equations (∂/∂x).
 
 - **𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐥 𝐓𝐫𝐚𝐧𝐬𝐟𝐨𝐫𝐦 𝐒𝐨𝐥𝐯𝐞𝐫:** Laplace, inverse Laplace, and Fourier transforms with symbolic results and step-by-step explanations.
 
