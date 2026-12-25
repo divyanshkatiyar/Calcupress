@@ -100,7 +100,7 @@ The CMPLX mode provides dedicated complex-number functionality.
 
 ## ∫ Calculus Workspace
 
-Essential calculus operations are integrated into CalcuPress.
+Essential calculus operations are integrated into CalcuPress™.
 
 | Operation | Capability |
 |---|---|
@@ -305,7 +305,7 @@ CalcuPress™ gives anyone working with scientific and mathematical concepts a u
   </a>
 </p>
 
-Open CalcuPress in any modern browser and select your desired workspace. Enable JavaScript and maintain an internet connection to load external mathematical resources.
+Open CalcuPress™ in any modern browser and select your desired workspace. Enable JavaScript and maintain an internet connection to load external mathematical resources.
 
 ---
 
@@ -325,12 +325,12 @@ Calcupress/
 
 ## 🎯 Future Plans
 
-CalcuPress is an evolving project. Potential future expansions include:
+CalcuPress™ is an evolving project. Potential future expansions may include:
 
 - 📊 Statistics Calculator
 - 💱 Currency Converter
 - 📅 Date Calculator
-- 🧪 Programmer Mode
+- 💻 Programmer Mode
 - ⌨️ Keyboard Shortcuts
 - 🎙️ Voice Input
 
@@ -340,7 +340,7 @@ These represent possible future enhancements and are not necessarily available i
 
 ## ⭐ Support
 
-If you find CalcuPress useful, consider giving the GitHub repository a ⭐.
+If you find CalcuPress™ useful, consider giving the GitHub repository a ⭐.
 
 Your support helps recognise the work behind the project and encourages further development and refinement of its scientific and engineering capabilities.
 
