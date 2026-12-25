@@ -12,7 +12,7 @@
 
 ---
 
-### ⚠️ DISCLAIMER
+### 🛑 WARNING 🛑
 
 **Copyright © 2026 CalcuPress™ | Divyansh Katiyar — All Rights Reserved.**
 
