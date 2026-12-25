@@ -26,9 +26,8 @@ Any violation of the above said terms is subject to legal action under applicabl
 
 ## 🚀 A New Dimension of Scientific Computing
 
-CalcuPress combines an elegant **Material You-inspired interface** with an expanding collection of scientific and engineering tools.
-
-What began as a scientific calculator and an all-in-one unit converter has transformed into a unified mathematical environment for calculation, symbolic problem-solving, and graphical visualization.
+CalcuPress combines an elegant **Material You-inspired interface** with an unified scientific and engineering environment
+for mathematical computing, symbolic problem-solving, and graphical visualization.
 
 ⚡ A consolidated workspace instead of disconnected tools.
 
