@@ -549,9 +549,23 @@ button.menu-btn {
   to { opacity: 0; transform: translateY(8px) scale(0.985); }
 }
 
-@media (max-width: 360px) {
-  #licenseGate { padding: 12px; }
-  .license-card { padding: 24px 18px 18px; border-radius: 24px; }
+/* Responsive Proprietary Software Warning */
+@media (max-width: 480px) {
+
+  #licenseGate {
+    padding: 10px;
+  }
+
+  .license-card {
+    padding: 24px 12px 18px;
+    border-radius: 24px;
+  }
+
+  .license-title {
+    font-size: clamp(12px, 4.2vw, 19px);
+    letter-spacing: 0;
+  }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
