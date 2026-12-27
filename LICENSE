@@ -125,9 +125,21 @@ Any dispute concerning this Agreement or the Software shall be subject to the ju
 
 Nothing in this Agreement is intended to exclude, restrict, or contractually override any right, remedy, exception, limitation, or obligation that cannot lawfully be excluded, restricted, or waived under applicable law.
 
-19. ENTIRE AGREEMENT
+19. PROHIBITION ON AUTOMATED SCRAPING, INDEXING, AND AI TRAINING
 
-This document constitutes the complete license terms governing the permissions granted by the Copyright Holder for the Software, except where a separate written agreement expressly supersedes or supplements these terms.
+To the maximum extent permitted by applicable law, no person, entity, automated agent, bot, crawler, scraper, headless browser, or machine-learning pipeline may access, harvest, extract, cache, index, parse, summarize, or ingest any portion of the Software—including its source code, algorithms, mathematical solvers, user-interface layouts, visual assets, or documentation—for dataset compilation, pre-training, fine-tuning, reinforcement learning, retrieval-augmented generation (RAG), vector embedding creation, model evaluation, benchmarking, or automated code synthesis without the express prior written authorization of the Copyright Holder.
+
+20. TECHNICAL INTEGRITY AND ANTI-CIRCUMVENTION
+
+In accordance with applicable anti-circumvention provisions (including Section 65A of the Copyright Act, 1957 of India), the User shall not bypass, disable, alter, strip, spoof, suppress, or interfere with any access gates, mandatory clickwrap consent mechanisms, Service Worker controls, attribution headers, digital watermarks, or copyright-management information integrated into the Software. Any version of the Software in which such controls or notices have been modified, suppressed, or removed is strictly unauthorized and constitutes an infringing copy.
+
+21. EQUITABLE RELIEF, INDEMNIFICATION, AND REMEDIES
+
+The User acknowledges that any unauthorized reproduction, distribution, reverse engineering, automated scraping, or commercial exploitation of the Software will cause immediate, severe, and irreparable harm to the Copyright Holder for which monetary damages alone would be an inadequate remedy. Accordingly, in addition to statutory damages, account of profits, and criminal or civil remedies available under applicable law, the Copyright Holder shall be entitled to seek immediate ex-parte or interim injunctive relief, specific performance, and immediate takedown orders without the necessity of proving actual damages or posting a bond. The User agrees to indemnify and hold harmless the Copyright Holder from all losses, liabilities, and legal costs arising from any material breach of this Agreement.
+
+22. ENTIRE AGREEMENT
+
+This document constitutes the complete and exclusive license terms governing the permissions granted by the Copyright Holder for the Software, superseding all prior or contemporaneous understandings, except where a separate written agreement executed by the Copyright Holder expressly supersedes or supplements these terms.
 
 ---
 
@@ -135,6 +147,6 @@ COPYRIGHT NOTICE
 
 Copyright © 2026 CalcuPress™ Divyansh Katiyar. All Rights Reserved.
 
-Unauthorized reproduction, distribution, commercial exploitation, or other use of protected portions of this Software without authorization may constitute copyright infringement or another violation of applicable law.
+Unauthorized reproduction, distribution, automated ingestion, circumvention, commercial exploitation, or other use of protected portions of this Software without authorization is strictly prohibited and subject to civil and criminal liability under applicable law.
 
 END OF LICENSE
